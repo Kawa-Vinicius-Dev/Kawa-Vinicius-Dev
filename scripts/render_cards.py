@@ -50,15 +50,16 @@ def boot_log(s):
     lines += [
         t(" :: Kawã Viana ::", GREEN, ' font-weight="bold"') + t("              (v2026.09)", DIM),
         "",
-        info + t("Starting KawaApplication · Ciência da Computação"),
+        info + t("Starting KawaApplication"),
+        info + t("Bacharel em Ciência da Computação"),
         info + t('Profile ativo: "backend"'),
-        info + t("Stack: Java, Spring Boot, PostgreSQL, React, TS"),
+        info + t("Stack: Java 21, Spring Boot, PostgreSQL, Docker"),
         info + t("Mapped /producao → FluxoDeGestao (cliente real)"),
         info + t("Mapped /projetos → PedeAi, InventarioRFID, Cardapio"),
         info + t("Trilha Backend Java ") + bar,
-        warn + t("JUnit 5, Mockito, JDBC, Docker: em treinamento"),
+        info + t("Testes: JUnit 5, Mockito, WireMock, ArchUnit"),
         info + t("Started KawaApplication in 2.3 seconds", GREEN),
-        info + t("Aberto a vagas: júnior / trainee / estágio"),
+        info + t("Aberto a vagas: back-end Java júnior"),
         info + t("Contato: kawa.vinicius.dev@gmail.com", BLUE),
     ]
     return svg(490, lines, 12, 21, 18, 0.1)
