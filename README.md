@@ -2,7 +2,7 @@
 
 # Kawã Viana
 
-### Desenvolvedor Backend em formação · Ciência da Computação · Java, Spring Boot, SQL
+### Desenvolvedor Back-end Java · Bacharel em Ciência da Computação · Spring Boot, PostgreSQL
 
 <br>
 
@@ -26,7 +26,7 @@
 
 </div>
 
-Formando em Ciência da Computação, com foco em desenvolvimento backend. Meu principal projeto é um sistema de gestão financeira que construí de ponta a ponta para uma empresa de guincho e que hoje roda em produção, usado pela equipe no dia a dia. Também desenvolvo aplicações Android em Java.
+Desenvolvedor back-end Java, Bacharel em Ciência da Computação. Meu principal projeto é o Fluxo de Gestão, sistema financeiro que construí de ponta a ponta para uma frota de guinchos e que roda em produção, usado pela equipe todo dia. Hoje construo o PedeAí, uma API em Spring Boot que integra pedidos do iFood e da 99Food (Open Delivery).
 
 ---
 
@@ -34,13 +34,13 @@ Formando em Ciência da Computação, com foco em desenvolvimento backend. Meu p
 
 <div align="center">
 
-![Skills](https://skillicons.dev/icons?i=java,spring,postgres,react,ts,git,androidstudio)
+![Skills](https://skillicons.dev/icons?i=java,spring,postgres,docker,githubactions,react,ts,git,androidstudio)
 
 </div>
 
-- **Uso em projetos:** Java, Spring Boot, APIs REST, PostgreSQL, React, TypeScript, Git/GitHub, Vercel
+- **Uso em projetos:** Java 21, Spring Boot, Spring Security (JWT), JPA, APIs REST, PostgreSQL, JUnit 5, Mockito, Docker, GitHub Actions, React, TypeScript
 - **Android:** Java, Android SDK
-- **Estudando agora:** JUnit 5, Mockito, SQL avançado, JDBC, Docker
+- **Estudando agora:** SQL avançado, JDBC, mensageria
 
 ## Projetos em destaque
 
@@ -51,19 +51,19 @@ Formando em Ciência da Computação, com foco em desenvolvimento backend. Meu p
 
 Sistema de gestão financeira para empresas de guincho — dashboard, DRE, controle de frota e conciliação de relatórios — em produção para um cliente real, sob a marca ANAIV. O status ao vivo está logo acima.
 
-**Stack:** Java · Spring Boot · PostgreSQL · React · TypeScript<br>
+**Stack:** PostgreSQL (RLS e funções) · Supabase · React · TypeScript · API original em Java/Spring Boot<br>
 **Links:** [código (versão demo)](https://github.com/Kawa-Vinicius-Dev/gestao-guincho-demo)
 
 </details>
 
 <details>
-<summary><code>$ cat projetos/pedeai.md</code> — pedidos de restaurante, da mesa à cozinha</summary>
+<summary><code>$ cat projetos/pedeai.md</code> — pedidos de restaurante, do iFood à cozinha</summary>
 
 <br>
 
-Gestão de pedidos para restaurantes: pedidos de vários canais (balcão, mesa, telefone, iFood), cozinha, impressão térmica e financeiro básico.
+API de pedidos para restaurantes: balcão, telefone, cardápio digital, iFood e 99Food num fluxo só, com cozinha em tempo real e impressão térmica.
 
-**Stack:** Java · Spring Boot · React · TypeScript<br>
+**Stack:** Java 21 · Spring Boot · PostgreSQL · JWT · SSE · React · TypeScript<br>
 **Links:** [código](https://github.com/Kawa-Vinicius-Dev/pedeai) · [demo](https://pedeai-phi.vercel.app)
 
 </details>
@@ -73,7 +73,7 @@ Gestão de pedidos para restaurantes: pedidos de vários canais (balcão, mesa, 
 
 <br>
 
-Aplicativo Android para inventário patrimonial: leitura RFID, validação por loja/setor e exportação de relatórios.
+Aplicativo Android para inventário patrimonial, entregue ao Novo Atacarejo: leitura RFID, validação por loja/setor e exportação de relatórios.
 
 **Stack:** Java · Android · SQLite<br>
 **Links:** [código](https://github.com/Kawa-Vinicius-Dev/app-leitura-rfid)
@@ -98,7 +98,9 @@ Estou seguindo uma [**trilha de backend Java**](https://github.com/Kawa-Vinicius
 
 ## Contato
 
-Aberto a oportunidades como desenvolvedor Java / Backend (júnior, trainee ou estágio).
+Aberto a vagas de desenvolvedor back-end Java júnior (presencial, híbrido ou remoto).
 
 [![Gmail](https://img.shields.io/badge/kawa.vinicius.dev@gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:kawa.vinicius.dev@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-kawaviana--dev-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kawaviana-dev)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-kawa--vinicius.vercel.app-000000?logo=vercel&logoColor=white)](https://kawa-vinicius.vercel.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-Kawa--Vinicius--Dev-181717?logo=github&logoColor=white)](https://github.com/Kawa-Vinicius-Dev)
